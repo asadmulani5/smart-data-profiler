@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Data Profiler Report</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9fafc;
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #0078D7;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        .container {
+            width: 85%;
+            margin: 20px auto;
+            background: white;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #0078D7;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            text-align: left;
+            padding: 10px;
+        }
+        th {
+            background-color: #f3f3f3;
+        }
+        .score {
+            font-size: 2em;
+            text-align: center;
+            color: #0078D7;
+            margin-top: 10px;
+        }
+        .footer {
+            text-align: center;
+            color: #555;
+            padding: 10px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📊 Smart Data Profiler Report</h1>
+    </header>
+
+    <div class="container">
+
+        <h2>Dataset Overview</h2>
+        <p><strong>Shape:</strong> 4 rows × 4 columns</p>
+        <p><strong>Columns:</strong> name, age, salary, city</p>
+
+        <div class="score">
+            🧠 Data Health Score: <strong>87.5%</strong>
+        </div>
+
+        <hr>
+
+        <h2>Missing Values</h2>
+        <table>
+            <tr><th>Column</th><th>Missing Values</th></tr>
+            
+                <tr><td>name</td><td>0</td></tr>
+            
+                <tr><td>age</td><td>1</td></tr>
+            
+                <tr><td>salary</td><td>1</td></tr>
+            
+                <tr><td>city</td><td>0</td></tr>
+            
+        </table>
+
+        <h2>Data Types</h2>
+        <table>
+            <tr><th>Column</th><th>Type</th></tr>
+            
+                <tr><td>name</td><td>object</td></tr>
+            
+                <tr><td>age</td><td>float64</td></tr>
+            
+                <tr><td>salary</td><td>float64</td></tr>
+            
+                <tr><td>city</td><td>object</td></tr>
+            
+        </table>
+
+        <h2>Descriptive Statistics</h2>
+        <table>
+            <tr>
+                <th>Statistic</th>
+                
+                    <th>name</th>
+                
+                    <th>age</th>
+                
+                    <th>salary</th>
+                
+                    <th>city</th>
+                
+            </tr>
+            
+                <tr>
+                    <td>name</td>
+                    
+                        <td>4</td>
+                    
+                        <td>4</td>
+                    
+                        <td>Asad</td>
+                    
+                        <td>1</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                </tr>
+            
+                <tr>
+                    <td>age</td>
+                    
+                        <td>3.0</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>25.0</td>
+                    
+                        <td>1.0</td>
+                    
+                        <td>24.0</td>
+                    
+                        <td>24.5</td>
+                    
+                        <td>25.0</td>
+                    
+                        <td>25.5</td>
+                    
+                        <td>26.0</td>
+                    
+                </tr>
+            
+                <tr>
+                    <td>salary</td>
+                    
+                        <td>3.0</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>55000.0</td>
+                    
+                        <td>5000.0</td>
+                    
+                        <td>50000.0</td>
+                    
+                        <td>52500.0</td>
+                    
+                        <td>55000.0</td>
+                    
+                        <td>57500.0</td>
+                    
+                        <td>60000.0</td>
+                    
+                </tr>
+            
+                <tr>
+                    <td>city</td>
+                    
+                        <td>4</td>
+                    
+                        <td>4</td>
+                    
+                        <td>San Jose</td>
+                    
+                        <td>1</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                        <td>nan</td>
+                    
+                </tr>
+            
+        </table>
+
+    </div>
+    <h2>Correlation Heatmap</h2>
+
+    <img src="correlation_heatmap.png" alt="Correlation Heatmap" style="max-width:100%;border-radius:10px;">
+
+<h2> Smart Insights</h2>
+<ul>
+    
+        <li>🔹 Column 'age' has 1 missing values (25.0%) — consider filling with median or mode.</li>
+    
+        <li>🔹 Column 'salary' has 1 missing values (25.0%) — consider filling with median or mode.</li>
+    
+        <li>🔗 Columns 'age' and 'salary' are highly correlated (corr = 1.00) — consider removing one.</li>
+    
+</ul>
+
+
+    <footer class="footer">
+        <p>Generated by <strong>Smart Data Profiler</strong> | © 2025 Asad Akbar Mulani</p>
+    </footer>
+
+</body>
+</html>
